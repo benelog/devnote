@@ -134,6 +134,73 @@
   - 위의 3개 사례를 개한 종합 내용
   - AI도구를 써도 인간의 통찰, 리뷰, 검증이 필요하다는 문장으로 마무리
 
+## 코드 생산 비용과 소프트웨어의 가치
+
+[Gemini 공유 대화: 소프트웨어 가치 0 수렴 공식 출처](https://share.gemini.google/IqCJoZlrZKHY) ([정규 공유 주소](https://gemini.google.com/share/77c5ce67bc7fa04577432c1a77a30999))의 내용을 출처 확인 수준에 따라 재정리. 공유 답변에 포함된 인용 링크는 모두 보존했다.
+
+### 구분할 개념
+
+- **코드 생산 비용(Cost of code)**: 코드를 구현하는 데 드는 비용. AI로 이 비용이 크게 낮아진다는 주장과 소프트웨어 전체의 가치가 없어진다는 주장은 다르다.
+- **코딩 행위의 가치(Value of coding)**: 구현 작업 자체의 경제적 가치. 작동하는 소프트웨어 결과물의 효용(Value of code)과 구분해야 한다.
+- **제품의 경쟁 우위(Moat)**: 구현 비용이 낮아지면 기능 복제가 쉬워지지만, 도메인 지식·데이터·업무 흐름·신뢰성까지 자동으로 복제되는 것은 아니다.
+- 아래 자료는 경영진의 전망과 기술·투자 분석이다. 비용이 문자 그대로 0이 되었다는 실증 결과나 업계 전체의 합의로 해석하지 않는다. 아키텍처, 테스트, 거버넌스, 유지보수 비용도 별도로 남는다.
+
+### 본문에서 확인한 직접 출처
+
+- [Beyond AI Models: Databricks and Optiver on the Future of Enterprise AI](https://www.optiver.com/insights/technology-blog/beyond-ai-models-databricks-and-optiver-on-the-future-of-enterprise-ai/) (Optiver, 2026.7.7)
+    - Databricks 제품 총괄 SVP David Meyer의 발언: “The cost of code is going to zero.”
+    - 수개월의 계획과 개발이 필요하던 커넥터를 AI로 일주일 만에 구현할 수 있게 되었다는 사례를 소개한다.
+    - 핵심은 코딩 속도뿐 아니라 프로세스 재설계다. 구현이 빨라져도 요구사항 문서 작성에 90일을 쓰는 방식은 비효율적이라고 지적한다.
+    - 팀들이 빠르게 만드는 과정에서 중복·상충하는 기능이 생길 수 있어, 공통 플랫폼·표준·인터페이스와 조직 차원의 조율이 더 중요해진다.
+    - 원문은 아키텍처·테스트·거버넌스·유지보수가 여전히 필요하다고 명시한다. 모델에 업무·기술·도메인 맥락을 전달하는 일도 주요 과제다.
+- [Zero or hero: A technical framework for valuing AI companies (Part II: AI applications)](https://www.leoniscap.com/research/zero-or-hero-a-technical-framework-for-valuing-ai-companies-(part-ii-ai-applications)) (Leonis Capital, 2025.4.22)
+    - “As the cost of code goes to zero, it is much easier for companies to reach feature parity and much harder to build a moat around single features.”
+    - 코드 비용 하락으로 경쟁사의 기능을 따라잡기는 쉬워지고, 단일 기능으로 경쟁 우위를 지키기는 어려워진다는 분석이다.
+    - AI 애플리케이션은 기반 모델의 기능 확장과 다른 애플리케이션의 시장 진입이라는 양방향 경쟁에 노출된다.
+    - 방어력은 독점 데이터, 깊은 업무 통합, 규제·컴플라이언스, 도메인 전문성, 예외 상황을 처리하는 역량에서 찾는다.
+
+### 경제 분석: 2차 글과 원문 구분
+
+- [The Cost of Code Is Going to Zero](https://keon.kim/writing/cost-of-code-is-going-to-zero/) (Keon Kim, 2026.2.13)
+    - 인터넷이 신문의 배포 비용을 낮춘 것처럼, AI가 소프트웨어 제작 비용을 낮추면서 기존 SaaS의 경쟁 구조를 흔든다는 분석이다.
+    - 개별 기업은 저렴한 코드의 혜택을 받지만 경쟁사도 같은 혜택을 받아 제품이 빠르게 범용화될 수 있다고 본다.
+    - 업무를 기록하는 시스템(system of record)에서 업무를 수행하는 시스템으로 가치가 이동하고, 좌석 기반 과금도 압박받는다는 주장이다.
+    - Gemini 답변은 이 링크를 Ben Thompson의 Stratechery 글처럼 소개했지만, 실제로는 해당 글을 참고문헌에 인용한 **별도의 2차 글**이다.
+    - 이 글에 제시된 원문: [Microsoft and Software Survival](https://stratechery.com/2026/microsoft-and-software-survival/) (Ben Thompson, Stratechery, 2026.2.3). 원문 전문은 이 정리에서 별도로 확인하지 않았다.
+
+### 공유 답변의 인터뷰·발언: 직접 확인이 더 필요한 항목
+
+다음은 공유 답변의 내용을 옮긴 것이다. 연결된 영상의 전체 발언이나 정확한 문맥을 별도로 확인하지 않았으므로, 직접 인용에는 원문 확인이 필요하다.
+
+- **Satya Nadella — BG2 Pod** (공유 답변 표기: 2024.12)
+    - [BG2 Pod 인터뷰 — Bill Gurley & Brad Gerstner 진행](https://www.youtube.com/watch?v=b4PhtbjZL30)
+    - 공유 답변은 비즈니스 애플리케이션을 비즈니스 로직이 얹힌 CRUD 데이터베이스로 설명하고, 로직 계층이 AI 에이전트 계층으로 이동한다는 발언을 소개한다.
+    - 이는 애플리케이션 구조와 SaaS의 변화에 관한 논의다. “소프트웨어의 가치가 0”이라는 직접 발언과 동일시하지 않는다.
+- **Francisco D'Souza — CNBC 인터뷰** (공유 답변 표기: 2026.4, 전 Cognizant CEO / Recognize 파트너)
+    - [Recognize's Francisco D'Souza on Value of Code vs. Coding](https://www.youtube.com/watch?v=kv9bXtroCgE)
+    - 공유 답변이 인용한 표현: “The value of code is infinite, but the value of coding is zero.”
+    - 결과물의 가치와 구현 행위의 가치를 대비하는 표현이다. 정확한 발언·게시일은 영상 확인이 필요하다.
+- **Dylan Field — Figma CEO**
+    - 공유 답변이 인용한 표현: “The marginal cost of software production is trending toward zero.”
+    - 구현이 쉬워질수록 무엇을 만들지 결정하는 안목(Taste)과 맥락(Context)이 중요해진다는 설명이다.
+    - 공유 답변은 2025년 말~2026년 초 인용 확산으로 소개하지만 **직접 출처 링크가 없다**. 인물 귀속·문구·시점을 검증된 직접 인용으로 사용하지 않는다.
+
+### 기술 패러다임 변화: 비용 0 주장의 배경 자료
+
+- **Andrej Karpathy**
+    - [Software 2.0](https://karpathy.medium.com/software-2-0-a64152b37c35) (공유 답변 표기: 2017.11, Medium)
+    - 공유 답변은 사람이 명시적으로 작성하는 논리를 학습된 신경망 가중치로 대체하는 Software 2.0을 배경으로 소개한다. 이 글 자체를 코드의 경제적 가치가 0이라는 직접 근거로 간주하지 않는다.
+    - “The hottest new programming language is English”라는 표현과 2025년 Software 3.0 강연도 언급한다. 해당 게시물·강연 링크는 공유 답변에 없으며, 게시 시점과 문맥은 별도 확인이 필요하다.
+- **Jensen Huang — World Governments Summit 대담** (공유 답변 표기: 2024.2)
+    - 공유 답변은 자연어로 프로그래밍할 수 있게 되어 누구나 프로그래머가 될 수 있다는 취지의 발언을 소개한다.
+    - 직접 출처 링크가 없고 발언 전문도 확인하지 않았다. “아무도 프로그래밍을 배울 필요가 없다” 또는 “코딩 기술의 시장 가치가 0이다”라는 단정적 인용은 피한다.
+
+### 인용할 때의 결론
+
+- 직접 확인한 표현은 “코드의 **생산 비용**이 0으로 향한다”와 “단일 기능의 **경쟁 우위**를 유지하기 어려워진다”이다.
+- 이를 “소프트웨어 결과물의 효용이 사라졌다”거나 “모든 개발·운영 비용이 이미 0이다”로 확대 해석하지 않는다.
+- 코드 작성 이후의 검증·통합·운영, 무엇을 만들지 결정하는 판단, 조직의 지식과 업무 맥락을 연결하는 일은 별도 가치와 비용을 갖는다.
+
 ## Related
 - [[code-review]]
 - [[ai-agent-role]]
