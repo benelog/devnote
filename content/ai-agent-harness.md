@@ -1,5 +1,11 @@
 ## Harness Engineering
 
+* [모든 코드가 엉망이다, 내 코드만 빼고 [영상]](https://news.hada.io/topic?id=38035) (GeekNews, 2026.11.29)
+    - Lauren Tan의 발표를 정리한 글로, 에이전트 자동화보다 코드베이스 정돈과 신뢰할 수 있는 검증 환경 구축이 먼저라고 강조
+    - 자연어 지침을 늘리기보다 API 설계·타입·린트·테스트로 제약을 강제하며, Dune에서는 제품 코드의 `useEffect` 사용과 Electron 메인·렌더러 간 임포트를 제한
+    - 에이전트가 앱을 직접 실행하고 영상·스크린샷·테스트 결과를 남기게 하며, TLA+·Lean 형식 검증과 UI 속성 기반 테스트를 추가 검증 계층으로 활용
+    - 팀이 한 달간 PR 11,000건을 프로덕션에 반영하면서 되돌린 비율을 약 0.5%로 유지하고 성능도 개선했다고 소개하며, 저품질 개발 루프의 자동화는 코드 문제와 토큰 비용만 확대한다고 지적
+
 * [스킬이 쏟아지는 시대, 내 하네스는 내가 만든다](https://news.hada.io/weekly/202615)
 * [같은 Opus인데 왜 결과가 다를까 — 하네스 엔지니어링이라는 답](https://www.fullstackfamily.com/@urstory/posts/14381)
 * [AI에게 게임을 만들게 하는 법 — 하네스 엔지니어링 실전 가이드]](https://www.fullstackfamily.com/@urstory/posts/14386)
