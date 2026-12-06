@@ -1,6 +1,8 @@
 ## Harness Engineering
 
 * [모든 코드가 엉망이다, 내 코드만 빼고 [영상]](https://news.hada.io/topic?id=38035) (GeekNews, 2026.11.29)
+    - 해설 영상: [AI 코드 슬롭 안 만드는 법 — SpaceX Grok Bot 팀이 PR 1만 개를 내보내고 0.5%만 되돌린 장치들](https://www.youtube.com/watch?v=ueA116hO_ho) (AgentOS)
+    - 원본 발표: [All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI](https://www.youtube.com/watch?v=O_zcc6Xl12g) (AI Engineer)
     - Lauren Tan의 발표를 정리한 글로, 에이전트 자동화보다 코드베이스 정돈과 신뢰할 수 있는 검증 환경 구축이 먼저라고 강조
     - 자연어 지침을 늘리기보다 API 설계·타입·린트·테스트로 제약을 강제하며, Dune에서는 제품 코드의 `useEffect` 사용과 Electron 메인·렌더러 간 임포트를 제한
     - 에이전트가 앱을 직접 실행하고 영상·스크린샷·테스트 결과를 남기게 하며, TLA+·Lean 형식 검증과 UI 속성 기반 테스트를 추가 검증 계층으로 활용
