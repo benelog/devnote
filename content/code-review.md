@@ -7,6 +7,14 @@
 - <http://en.wikipedia.org/wiki/Fagan_inspection>
 - [code review 조사 자료](http://swprocess.egloos.com/2462137)
 
+## AI 시대의 코드 리뷰
+
+- [사람이 코드를 읽지 않게 되는 날, 우리는 무엇을 리뷰해야 하는가](https://evan-moon.github.io/2026/12/11/code-review-when-humans-stop-reading/)
+  - 코드 리뷰는 버그 탐지뿐 아니라 팀의 지식 공유와 코드 소유권을 유지하는 과정이다. AI가 구현을 더 잘해도 사람의 의도와 명세 사이의 간극은 남는다.
+  - 사람의 리뷰 대상을 구현의 세부에서 '무엇이 맞는가'를 정의하는 규칙으로 옮긴다. 속성 기반 테스트로 불변 조건을 검증하고, 뮤테이션 테스트로 빠진 규칙을 찾으며, 타입과 모듈 경계로 제약을 강제한다.
+  - 구현을 맡은 AI가 테스트와 채점 기준까지 바꾸지 못하도록 권한을 분리한다. 핵심 규칙은 사람이 작성하거나 승인하고, 검증 AI를 쓰더라도 정답의 기준은 사람이 정한다.
+  - 매 PR에서는 규칙을, 구조가 크게 바뀔 때는 구현의 가독성과 모듈 경계를 중점적으로 리뷰한다. 장애 대응 훈련과 구현을 따라가는 시간을 남겨 복구 능력을 유지한다.
+
 ## Egoless Programming
 
 * [Egoless Programming](http://lastmind.net/blog/2008/01/egoless-programming.html)
