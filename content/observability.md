@@ -4,6 +4,15 @@
 
 - <https://www.splunk.com/en_us/blog/learn/melt-metrics-events-logs-traces.html>
 
+## AI 에이전트 디버깅
+
+- [How to effectively debug when you no longer understand the code](https://copyconstruct.medium.com/how-to-effectively-debug-when-you-no-longer-understand-the-code-bd3dcb2c5f7b) (Cindy Sridharan, 2026.10.10)
+    - 지연·메모리 누수·멈춤 사례를 통해 코드만 읽고 만든 그럴듯한 설명보다 로그·프로파일·네트워크 등 실제 실행 증거로 원인을 검증해야 한다고 강조
+    - 관측 사실을 모은 `factual tier`와 가설을 다루는 `derivative tier`를 분리하고, 모든 사실을 제약 조건으로 삼아 하나라도 모순되는 가설은 배제
+    - 대조군과 비교해 신호를 추린 뒤, 소수 가설만 설명할 수 있는 강한 신호로 후보를 좁히고 모든 사실에 대조해 검증하는 3단계 루프를 제안
+    - 신호가 약하거나 모든 가설이 실패하면 추측을 늘리지 말고 더 낮은 계층의 데이터를 수집하며, 반대 검토자도 주장 자체보다 대조군·수집 방법·근거를 검증해야 한다고 설명
+    - 개발자의 역할을 코드 이해에서 검증 루프 설계로 확장하고, 에이전트에는 원시 데이터를 제공하되 읽기 전용·조사 범위·기간 제한·개인정보 보호·감사 가능한 접근 정책을 적용할 것을 제안
+
 ## Trace
 
 - [대규모 분산 시스템 추적 플랫폼, Pinpoint](https://d2.naver.com/helloworld/1194202)
