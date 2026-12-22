@@ -21,6 +21,9 @@
 
 ## Platform
 
+- [OneUptime](https://oneuptime.com/)
+  - uptime monitoring, status page, on-call, incident management, logs, metrics, traces를 한 플랫폼에 묶은 오픈소스(Apache 2.0) 관측성·인시던트 관리 도구. Pingdom, Statuspage, PagerDuty, Datadog, Sentry를 대체하는 구성을 표방한다.
+  - OpenTelemetry-native이며, Cloud 무료 플랜과 Docker Compose·Kubernetes(Helm) self-hosted Community Edition을 제공한다. AI 에이전트가 인시던트의 traces·logs·metrics를 읽어 근본 원인을 설명하고 수정 PR을 여는 기능을 내세운다.
 - [OpenObserve](https://github.com/openobserve/openobserve)
   - logs, metrics, traces, RUM, session replay, SLO, LLM observability를 다루는 오픈소스 관측성 플랫폼. Datadog, Splunk, Elasticsearch 대안을 표방하며 단일 바이너리 배포와 낮은 저장 비용을 강조한다.
 - [Uptrace](https://github.com/uptrace/uptrace)
