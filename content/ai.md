@@ -17,6 +17,12 @@
 - <https://petite-peacock-6e6.notion.site/AI-1f9b7b6880c480148190cbaf071eb2f8>
 
 ## 유용한 도구
+* [OpenMontage](https://github.com/OpenMontageInc/OpenMontage)
+    - 자연어 요청을 리서치·대본·장면 계획·소재 생성·편집·최종 합성으로 연결하는 오픈소스 AI 에이전트 기반 영상 제작 시스템
+    - Claude Code, Cursor, Copilot, Windsurf, Codex 등 파일을 읽고 코드를 실행할 수 있는 코딩 에이전트와 연동하며, 단계별 스킬·체크포인트·사용자 승인으로 제작 흐름을 관리
+    - 설명 영상, 모션 그래픽, 화면 데모, 실사 다큐멘터리 몽타주, 긴 영상의 숏폼 변환, 번역·더빙 등 다양한 제작 파이프라인 제공
+    - Remotion 또는 HyperFrames로 영상을 합성하고 FFmpeg로 후처리하며, 로컬 도구와 선택적으로 연결한 외부 생성 API를 조합
+    - Backlot 로컬 스토리보드에서 제작 진행 상황·소재별 비용·품질 점수를 확인하고, 렌더링 전에 장면별 시안을 승인하는 흐름 지원
 * https://github.com/epoko77-ai/im-not-ai
 
 ## Children
