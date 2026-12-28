@@ -9,6 +9,18 @@
 
 ## 도구
 
+* [Mixdog](https://mixdog.ai/)
+    - 자체 Rust 하네스 기반의 무료 오픈소스 데스크톱 앱으로, 여러 모델의 코딩 에이전트를 한곳에서 병렬 실행·관리
+    - 역할마다 모델·추론 수준·규칙을 지정하고 자동 폴백을 지원하며, 분할 화면에서 독립 세션과 토큰 사용량·예상 비용·캐시 적중률을 확인
+    - Claude·ChatGPT·Grok 계정 또는 API 키로 연결하고, 편집기·터미널·Git을 통합해 변경 검토·테스트·커밋까지 처리
+    - 원격 SSH·모바일 세션 접근과 상주 봇·예약 실행·웹훅을 제공하며, Windows·macOS·Linux에서 사용 가능하다고 안내
+* [Tern](https://tern.build/)
+    - 여러 코딩 에이전트를 병렬 운영하는 네이티브 앱·터미널 도구로, 작업마다 별도 Git worktree와 브랜치를 만들어 변경을 격리
+    - 통합 리뷰 큐에서 diff에 남긴 의견을 에이전트에 전달하고, 작업 간 동일 파일 수정 경고와 병합·푸시·PR 생성 흐름을 제공
+    - Claude Code·Codex·Gemini CLI 등 기존 CLI 에이전트와 사용자 계정을 활용하며, 창을 닫아도 데몬이 실행을 유지하고 터미널 재접속·휴대폰 승인을 지원
+    - 별도 Tern 서버 없이 로컬에서 동작하되 에이전트는 각 모델 제공자와 통신하며, 원격 접근에는 Tailscale·LAN·자체 릴레이를 활용
+    - 무료이지만 비공개 소스이며, 데스크톱 앱은 macOS용, CLI·터미널 UI는 Linux·FreeBSD도 지원한다고 안내
+
 - [OpenClaw — Personal AI Assistant](https://openclaw.ai/)
 * [Stagehand](https://github.com/browserbase/stagehand)
     - Browserbase가 만든 브라우저 에이전트용 SDK로, TypeScript·Python·Go에서 Playwright 기반 브라우저 자동화에 LLM의 `observe`, `act`, `extract` 추상화를 얹어 사용
