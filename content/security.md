@@ -134,6 +134,7 @@ Open ssl
 - <http://erratasec.blogspot.com/2007/08/sidejacking-with-hamster_05.html>
 
 ## Children
+- [[idor-bola]]
 - [[java-security]]
 - [[sql-injection]]
 - [[xml-injection]]
