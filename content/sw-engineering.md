@@ -136,6 +136,12 @@ Maintenance Programmers. Englewood Cliffs, NH: Prentice-Hall
 
 ## 요구분석 기법
 
+- [EARS(Easy Approach to Requirements Syntax) | Wikipedia](https://en.wikipedia.org/wiki/Easy_Approach_to_Requirements_Syntax)
+    - 자연어 요구사항의 모호함을 줄이기 위해 적용 조건, 시스템 이름, 시스템이 수행해야 할 동작을 일정한 순서로 쓰는 방법
+    - 항상 적용되는 요구사항은 `The <system> shall <response>`로 쓰고, 선택 기능이 있는 제품에만 적용하면 앞에 `Where <feature>`를 붙임
+    - `While`은 특정 상태가 유지되는 동안, `When`은 사건이 발생한 시점을 가리킴. 두 조건을 한 문장에 함께 쓸 수도 있음
+    - 예: `While an order is awaiting payment, when the customer cancels the order, the system shall release the reserved stock.` (결제 대기 중인 주문을 고객이 취소하면 시스템은 해당 주문에 할당한 재고를 해제해야 한다.)
+    - 오류 등 원치 않는 상황과 그에 대한 시스템의 대응은 `If <condition>, then the <system> shall <response>`로 표현
 - [유스케이스나 사용자스토리 크기 기준](http://cavin.egloos.com/4869054)
 
 유스케이스 모델링 → 웹화면 프로토타이핑→ 요구사항명세화 → 시스템화 범위
